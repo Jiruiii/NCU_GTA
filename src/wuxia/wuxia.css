@@ -1,0 +1,118 @@
+/* 松濤俠影：ink, xuan paper, antique gold and cinnabar over the original layout. */
+:root{
+  --ink:#16110c;--paper:#f3ead6;--gold:#d9b46a;--mint:#86cfb0;--quiet:#c9c1ae;
+  --cinnabar:#b9372a;--jade:#7fc8ad;--deep:rgba(20,15,10,.86);
+  --kai:'DFKai-SB','BiauKai','標楷體','KaiTi','STKaiti','Kaiti TC',serif;
+}
+body{background:#120e0a}
+h2,h3,.row b,#task,#place,#cap,.wordmark h1,.window header h2,.ctl b,.stamps,.summary{font-family:var(--kai)}
+h2{letter-spacing:.14em}
+small,.latin,.mast{color:var(--gold)}
+kbd{background:#1b140ecc;border-color:#d9c49a88;color:#f6ecd5}
+
+/* Title */
+.splash{background:
+  radial-gradient(ellipse at 18% 50%,#120c07d9 0%,#140d0890 34%,transparent 62%),
+  linear-gradient(0deg,#120c07c2,transparent 24%),
+  linear-gradient(180deg,#0e0905a0,transparent 18%)}
+.wordmark h1{color:#f6ecd3;text-shadow:0 .05em .02em #3a1d0f88,0 0 .5em #ffd9a033;-webkit-text-stroke:.012em #f6ecd3;letter-spacing:-.06em}
+.wordmark i{background:var(--cinnabar);color:#fbe9cf;box-shadow:0 0 0 2px #f3d9b244 inset}
+.mast{color:#f3dcbf}
+.dot{background:var(--cinnabar);box-shadow:0 0 1rem #e0603f}
+.motto{font:600 clamp(16px,2.5vh,30px)/1 var(--kai);letter-spacing:.9em;color:#e9d6ae;margin:2.2vh 0 0 1.5vw;text-shadow:0 2px 8px #000;display:flex;align-items:center;gap:1.2rem}
+.motto:before{content:'';width:3.2rem;height:1px;background:linear-gradient(90deg,transparent,#e5c48a)}
+.titleButtons .row{background:linear-gradient(90deg,#1a120bc4,#1a120b55);border-left-color:#e8d2a640}
+.titleButtons .row b{font-family:var(--kai);letter-spacing:.42em;font-size:1.08em}
+.row.primary,.titleButtons .row:focus-visible,.titleButtons .row:hover{background:linear-gradient(90deg,#b9372a,#9c2c22);color:#fbeedb;border-left-color:#f3c98a}
+.row.primary:hover{background:linear-gradient(90deg,#c9443a,#a8352a)}
+.titleButtons:has(.row:not(.primary):focus-visible) .row.primary,.titleButtons:has(.row:not(.primary):hover) .row.primary{background:#1a120b88;color:#f3ead6;border-left-color:#e8d2a640}
+.row.chosen,.row:hover,.row:focus-visible{background-color:#d9b46a1f;border-left-color:var(--cinnabar);color:#f2d79c}
+.saveText{color:#e6dccb}
+
+/* Windows: dark lacquer with gilt rules */
+.overlay{background:rgba(14,9,5,.55)}
+.window{background:
+  radial-gradient(circle at 12% 8%,#2a1f15f2,transparent 55%),
+  linear-gradient(140deg,#1d150ef7,#120d09f7 70%);
+  border-top:0;box-shadow:0 0 0 1px #d9b46a33 inset,0 0 0 5px #120d0900 inset,0 2rem 7rem #000a;position:relative}
+.window:before{content:'';position:absolute;inset:.45rem;border:1px solid #d9b46a2e;pointer-events:none}
+.window header{border-bottom:1px solid #d9b46a3a}
+.window header small{color:#c99a5a}
+.hint,.legend{color:#bfb39c}
+.msg{color:#cbbfa6}
+input[type=range]{accent-color:var(--cinnabar)}
+
+/* HUD */
+#hud{text-shadow:0 1px 4px #000a}
+#shade{background:linear-gradient(0deg,#140c0666,transparent 22%,transparent 86%,#140c0640)}
+#mission{background:linear-gradient(90deg,#16100bf0,#16100bb5 70%,#16100b00);border-left:.21em solid var(--cinnabar)}
+#cap{color:#e9cf98}
+#cap b{background:var(--cinnabar);transform:none;width:.62rem;height:.62rem;box-shadow:0 0 0 1px #f0c79a66}
+#task{letter-spacing:.1em}
+#radio:not(:empty){background:linear-gradient(90deg,#16100bd6,#16100b90 80%,#16100b00);border-left:2px solid var(--jade)}
+#radio b{color:var(--jade);font-family:var(--kai)}
+#wallet svg{color:#e7c37c}
+#hud i{background:#1c140ec0}
+#hud i u{background:linear-gradient(90deg,#c9963f,#f0d08b)}
+#hp i u{background:linear-gradient(90deg,#4f9e83,#8fdcbc)}
+#hp span{color:#a8e8cd}
+#rad{background:#1b140ecc;border-color:#d9c49a99}
+#place svg{color:var(--cinnabar)}
+#target:not(:empty) div{background:#16100b;color:#f0cf8a;font-family:var(--kai)}
+#target b{background:var(--cinnabar);border-color:#f8e6c8}
+#route:not(:empty){background:#16100bde;color:#f0cf8a}
+#toast:not(:empty){font-family:var(--kai);letter-spacing:.12em}
+
+/* Martial bar */
+#jianghu{right:var(--pad);bottom:var(--pad);width:clamp(250px,22vw,380px);text-align:right}
+#hud.inride #jianghu{display:none}
+.qi{display:flex;align-items:center;gap:.5rem;margin-bottom:.55rem}
+.qi label{font:700 .9rem var(--kai);letter-spacing:.3em;color:#f0d79c}
+.qi i{flex:1;height:.42rem!important;border:1px solid #d9b46a55}
+.qi i u{background:linear-gradient(90deg,#b77b2a,#f7dc94 70%,#fff5d6)!important;box-shadow:0 0 .6rem #ffd27a88}
+.qi em{font:600 .85rem Bahnschrift,sans-serif;font-style:normal;color:#f6e3b4;min-width:2.2em}
+.skills{display:flex;justify-content:flex-end;gap:.55rem}
+.skill{position:relative;width:3.35rem;height:3.35rem;border-radius:50%;display:grid;place-items:center;overflow:hidden;
+  background:radial-gradient(circle at 40% 35%,#3a2a1c,#17100b 70%);box-shadow:0 0 0 1px #d9b46a88,0 0 0 3px #17100b,0 0 0 4px #d9b46a33,0 .3rem .9rem #000a}
+.skill b{font:900 1.55rem/1 var(--kai);color:#f5e2b8;text-shadow:0 0 .5rem #ffcf7a66;position:relative;z-index:1}
+.skill{overflow:visible}
+.skill kbd{position:absolute;top:-.3rem;left:-.3rem;font-size:.66rem;min-width:1.35em;height:1.35em;margin:0;z-index:3;background:#120c08;border-color:#d9b46a99}
+.skill span{position:absolute;bottom:.28rem;left:50%;transform:translateX(-50%);white-space:nowrap;font:600 .56rem var(--kai);color:#b9a988;z-index:3}
+.skill:after{content:'';position:absolute;inset:0;border-radius:50%;background:linear-gradient(to top,#000c var(--cd),transparent var(--cd));z-index:2;pointer-events:none}
+.skill.locked b{color:#6e6253;text-shadow:none}
+.skill.locked{box-shadow:0 0 0 1px #6e625366,0 0 0 3px #17100b}
+.skill.poor b{color:#a28b6b}
+.skill.on{box-shadow:0 0 0 1px #9ff0d0,0 0 1.2rem #6fe0bb88}
+.skill.on b{color:#c8ffe9}
+.skills{margin-bottom:.6rem}
+.tally{font:600 .85rem var(--kai);letter-spacing:.14em;color:#e9d6ae}
+.tally b{color:#ffd98a;font-size:1.15rem;margin:0 .15rem}
+.tally span{margin-left:.8rem;color:#ffb27a}
+#hud:has(#speed:not(:empty)) #jianghu{display:none}
+
+#qhint:not(:empty){left:50%;transform:translateX(-50%);bottom:calc(var(--pad) + 3.2rem);padding:.45rem 1.2rem;
+  background:linear-gradient(90deg,#16100b00,#16100bd0 18%,#16100bd0 82%,#16100b00);font-size:.92rem;letter-spacing:.08em;white-space:nowrap;color:#f3e3bf}
+#trial:not(:empty){top:calc(var(--pad) + 4.4rem);left:50%;transform:translateX(-50%);text-align:center;padding:.6rem 2.4rem;
+  background:linear-gradient(90deg,#16100b00,#16100bd8 22%,#16100bd8 78%,#16100b00)}
+#trial b{font:700 1.1rem var(--kai);letter-spacing:.4em;color:#f3d38e;display:block}
+#trial div{font-size:.8rem;color:#d8ccb3;letter-spacing:.15em}
+#trial strong{display:block;font:700 2.3rem Bahnschrift,sans-serif;color:#fff3d6;letter-spacing:.04em}
+#trial small{color:#cdb98d;letter-spacing:.2em}
+
+#poem:not(:empty){top:12vh;right:9vw;display:flex;flex-direction:row-reverse;gap:2.2rem;align-items:flex-start;pointer-events:none;transition:opacity .25s}
+#poem .verse{display:flex;flex-direction:row-reverse;gap:1.4rem}
+#poem .verse p{writing-mode:vertical-rl;font:900 clamp(30px,5.4vh,64px)/1.05 var(--kai);letter-spacing:.28em;color:#fbf2dd;
+  text-shadow:0 0 1.2rem #000,0 0 .3rem #00000088;margin:0}
+#poem .verse p:nth-child(2){margin-top:4.5rem}
+#poem .by{display:flex;flex-direction:column;align-items:center;gap:.9rem;margin-top:1rem}
+#poem .by i,#poem .by b{writing-mode:vertical-rl;text-orientation:upright}
+#poem .by i{font:600 1.05rem var(--kai);font-style:normal;color:#e8d4ab;letter-spacing:.3em}
+#poem .by b{background:var(--cinnabar);color:#fbe9cf;font:900 .95rem var(--kai);padding:.5rem .3rem;letter-spacing:.2em;border-radius:3px;box-shadow:0 0 0 2px #f3d9b244 inset}
+@keyframes brush{0%{opacity:0;filter:blur(6px)}14%{opacity:1;filter:blur(0)}82%{opacity:1}100%{opacity:0}}
+.jhNext{margin:.2rem 0 .8rem;color:#e9cf98}
+.maptabs.worldTabs button{font-family:var(--kai)}
+#toast:not(:empty),#use:not(:empty){background:linear-gradient(90deg,#17100bf2,#1d140ef2);box-shadow:0 0 0 1px #d9b46a2a inset,0 4px 20px #0004}
+#toast{border-top-color:var(--cinnabar)!important;color:#f6dca4!important}
+#use kbd{background:#e8c47a}
+#bag{bottom:calc(var(--pad) + 10.4rem)}
+#qhint:not(:empty){bottom:calc(13% + 3.1rem)}

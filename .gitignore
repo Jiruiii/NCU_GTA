@@ -1,0 +1,6 @@
+node_modules/
+dist/
+output/
+.playwright-cli/
+中壢夜行.html
+*.log

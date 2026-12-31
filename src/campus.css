@@ -1,0 +1,39 @@
+.campusGrid section{display:flex;flex-direction:column;min-height:0}
+#ncuPlan{display:block;width:min(65vh,100%);height:auto;margin:auto;border:1px solid #8da99e60;cursor:crosshair}
+.ncuSummary,.site,.site button{display:flex;align-items:center;justify-content:space-between}
+.ncuSummary{margin:0 0 .85rem;letter-spacing:.06em;color:var(--gold)}
+.ncuSummary span,.site span{font-size:.86rem;color:#c0d5cd}
+.ncuList{overflow:auto;max-height:48vh;scrollbar-width:thin;scrollbar-color:#44625a transparent;touch-action:pan-y}
+.site{border-bottom:1px solid #dfffe515;background:#c6dddf07}
+.site button{gap:.8em;min-height:3.15rem;padding:0 .84em;letter-spacing:.04em}
+.site button:first-child{flex:1}
+.site button:last-child{color:var(--mint);font-size:.9em}
+.site button:hover,.site button:focus-visible,.navTo{background:#ffc76b1c;color:var(--gold)}
+.site b{margin-right:auto}
+.site em{display:grid;place-items:center;font:700 .81em Bahnschrift,sans-serif;color:#e9e9de;background:#c6e1d613;width:1.95em;height:1.95em;border-radius:50%}
+.site em.visited{color:#183138;background:var(--mint)}
+.navTo em{background:var(--gold);color:#172420}
+.campusGrid .hint{margin:.85rem 0}
+.campusGrid .row{margin-top:auto}
+#hud.campus .hands,#hud.campus [data-do=garage]{display:none}
+#hud.campus #hp{gap:.36em}
+#hud.campus #hp i{height:.36em;opacity:.9}
+#hud.campus #hp i u{background:var(--mint)}
+@media(max-height:520px){.titleButtons .row{min-height:7.2vh!important}.landing .brand{margin-bottom:3vh}.titleButtons{gap:2px}.landing .saveText{margin-top:.6rem}}
+@media(max-width:720px){.campusGrid{gap:.8rem}.ncuList{max-height:40vh}}
+
+
+#place{position:relative}
+#place .grade{display:inline-block;position:absolute;bottom:130%;left:0;padding:.24em .58em;background:#0a1c23d6;font-size:.78em;color:#9cf1d7;letter-spacing:.025em;border-left:.18rem solid currentColor;white-space:nowrap}
+.window.worldWindow{width:min(96vw,94rem);padding:1.36rem 1.9rem}
+.worldWindow header{margin-bottom:.83rem;padding-bottom:.78rem}
+.unified.mapgrid{grid-template-columns:1.3fr 1fr;gap:1.55rem}
+.unified.mapgrid.overview{grid-template-columns:1.95fr 1fr}
+.unified section{min-width:0;max-height:70vh;overflow:auto;scrollbar-width:thin}
+.unified section .row{min-height:2.6rem;font-size:.93rem}
+.worldTabs{display:flex;gap:.35rem;margin:.1rem 0 .83rem}
+.worldTabs button{flex:1;white-space:nowrap}
+.unified #atlas{aspect-ratio:auto;height:auto;max-height:none;width:min(100%,60vh);max-width:none}
+.unified.overview #atlas{width:min(100%,104vh)}
+@media(max-width:760px){.unified.mapgrid,.unified.mapgrid.overview{grid-template-columns:1fr;gap:.55rem}.window.worldWindow{width:96vw;padding:1.12rem}.unified section{max-height:none}}
+

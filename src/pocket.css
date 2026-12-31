@@ -1,0 +1,88 @@
+.pocket{width:min(94vw,76rem);height:min(90vh,48rem);min-height:0;background:linear-gradient(135deg,#162a32f7,#0a161dfa 67%);border-top:2px solid var(--gold);box-shadow:0 2rem 8rem #01080db5;display:flex;flex-direction:column;overflow:hidden}
+.pocket header,.pocket nav,.pkGoal,.pkMoney,.pkTitle,.pkRow,.pkActions,.pkActions .pkActions,.pkBadges article,.pkReceipt,.pkTotals{display:flex;align-items:center}
+.pocket header{justify-content:space-between;padding:1.2rem 2rem;gap:1.65rem}
+.pkBrand{display:flex;flex-direction:column;gap:.25rem;margin-right:auto}
+.pkBrand small,.pkCaption small,.pkJob small{font-size:.72rem}
+.pkBrand strong{font-size:1.8rem;letter-spacing:.14em;line-height:1.25}
+.pkMoney{color:#98ffd8;font-weight:700;font-size:1.78rem;gap:.55rem}
+.pkClose{font-size:.93em;color:#c9d3d5}.pkClose kbd{margin-left:.44em}
+.pkGoal{font-size:.86rem;gap:.75rem;color:#dfe8e6;padding:.48rem .85rem;background:#27353b}
+.pkBar{height:.26rem;background:#788a9055;overflow:hidden;border-radius:4px;margin:.76rem 0 .12rem}
+.pkBar div{height:100%;background:var(--gold)}
+.pkGoal .pkBar{width:5rem;margin:0}
+.pocket nav{background:#0003;border-block:1px solid #a1b9bc28;margin:0;flex:none}
+.pocket nav button{flex:1;display:flex;align-items:center;gap:.7rem;padding:.95rem 0;justify-content:center;letter-spacing:.1em;font-weight:bold;color:#b5c1c7;border-bottom:.17rem solid transparent}
+.pocket nav button:hover{color:white}
+.pocket nav button.sel{color:var(--gold);border-color:currentColor;background:#ffca6617}
+.pocket nav button em{width:.45rem;height:.45rem;border-radius:100%;background:#72f8c6;margin-left:-.35em}
+.pocket main{display:grid;grid-template-columns:1.08fr 1fr;flex:1;min-height:0;gap:1.65rem;padding:1.42rem 2rem .8rem}
+.pkFeature{position:relative;min-width:0;min-height:0;background:linear-gradient(160deg,#243c47,#142228);overflow:hidden;border:1px solid #dae7ee17}
+.pkCaption{position:absolute;bottom:0;left:0;width:100%;padding:4.3rem 1.45rem 1.24rem;background:linear-gradient(0deg,#061018 12%,#061018df 55%,transparent);pointer-events:none}
+.pkCaption h2{font-size:1.7rem;letter-spacing:.07em;margin-top:.3rem}
+.pkCaption p{font-size:.94rem;color:#dde4e6;line-height:1.55;margin-top:.38rem}
+.pkStudio,.pkDiagram{position:absolute;inset:0;background:radial-gradient(ellipse at 48% 35%,#507782a6,transparent 63%),repeating-linear-gradient(0deg,transparent,transparent 2.95rem,#bfe1e911 3rem),repeating-linear-gradient(90deg,transparent,transparent 2.95rem,#bfe1e911 3rem)}
+.pkDiagram{display:grid;place-items:center;padding-bottom:5rem}
+.pkDiagram svg{width:46%;height:auto;max-height:90%;stroke-width:.82;color:#e8b96b;filter:drop-shadow(0 0 20px #ffb84b3b)}
+.pkDiagram b{position:absolute;top:1rem;left:1rem;letter-spacing:.2em;font-size:.76rem;color:#adc9cd}
+#outfitpreview{width:100%;height:95%;object-fit:contain;cursor:grab;touch-action:none}
+#outfitpreview:active{cursor:grabbing}
+.spin{position:absolute;right:.9rem;top:.9rem;padding:.48rem .68rem;background:#07171ead;font-size:.83rem;display:flex;align-items:center;gap:.5rem}
+.roomPreview{width:100%;height:90%;object-fit:cover}
+.pkColumn{display:flex;flex-direction:column;min-height:0;min-width:0;gap:.7rem}
+.pkTitle{justify-content:space-between;gap:1rem}
+.pkTitle h3{margin:0}
+.pkTitle span,.pkSub,.pkLabel span,.pkReceipt time{font-size:.82rem;color:#9fb4bd}
+.pkList{overflow-y:auto;min-height:0;flex:1;scrollbar-width:thin;scrollbar-color:#54727a #11191e;touch-action:pan-y;overscroll-behavior:contain}
+.pkRow{width:100%;text-align:left;background:#f9fbff07;padding:.59rem .78rem;border-left:.18rem solid transparent;gap:1rem;margin:0 0 .32rem;min-height:3.87rem}
+.pkRow:last-child{margin-bottom:0}
+.pkRow:hover{background-color:#e3f0ff17}
+.pkRow.sel{background:#ffbe4521;border-left-color:var(--gold)}
+.pkRow.sel .pkLabel b,.pkPrice,.pocket .plus{color:var(--gold)}
+.pkIcon,.fabric{display:grid;place-items:center;width:2.57rem;height:2.57rem;background-color:#5570763b;color:#f2e7d4;flex:none}
+.fabric{background:linear-gradient(120deg,#fff2,transparent 80%),var(--swatch);border:1px solid #ffffff30}
+.pkLabel{display:flex;gap:.26rem;flex-direction:column}
+.pkLabel b{font-size:1rem;letter-spacing:.04em}
+.pkLabel span{line-height:1.4}
+.pkPrice{font-size:.95rem;white-space:nowrap;margin-left:auto}
+.pkRow.owned .pkPrice,.pocket .plus{color:#7ce9c0}
+.pkActions{width:100%;gap:.55rem;min-height:3.1rem}
+.pkActions button,.claim,.pkBadges .secondary{padding:.56rem .9rem;min-height:3rem;font-size:.95rem;font-weight:700;white-space:nowrap}
+.pkActions .pkActions{flex:1;min-width:0}
+.pkActions button{flex:1}
+.pkActions .secondary{flex:0 0 auto}
+.secondary{background:#32434b;color:#d8e6ec}
+.purchase,.claim{background:var(--gold);color:var(--ink)}
+.purchase:hover,.claim:hover{background:#ffda89;color:var(--ink)}
+.pkMinor .purchase{background:#ffffff0d;color:var(--gold);font-size:.87rem}
+.pocket button:disabled{cursor:default;background:#7493a12e;color:#acc0c9}
+.pocket footer{font-size:.85rem;letter-spacing:.03em;padding:.57rem 2rem 1.24rem;color:#a9bdc2;line-height:1.45}
+.pocket .received{color:#ffe2a6}
+.pkInfo,.pkTotals,.pkJob,.pkBadges article,.pkReceipt{padding:.9rem 1rem;background:#d2ebff09;font-size:.94rem}
+.pkReceipt,.pkBadges article,.pkTotals{justify-content:space-between;gap:1rem}
+.pkTotals{padding:1.18rem;justify-content:space-around}
+.pkTotals strong{display:block;font-size:1.58rem}
+.pkReceipt span{margin-left:auto}
+.pkReceipt{padding:.72rem .75rem;margin-bottom:2px}
+.pkBadges article{margin-bottom:.35rem}
+.pkBadges article>div{flex:1}
+.pkBadges button{min-width:7rem}
+.pkSub{margin-top:.24rem}
+.pkJob{width:100%;padding:1.33rem 1rem;margin-bottom:.6rem;text-align:left;position:relative;border-left:2px solid var(--gold)}
+.pkJob b{display:block;font-size:1.3rem;line-height:1.75}
+.pkJob strong{position:absolute;top:1.7rem;right:1rem;font-size:1.4rem;color:var(--mint)}
+.pkJob.lock{border-color:#6e878d}
+.pkJob.lock strong{color:#a2b3b9}
+.pkJob:hover,.pkMinor button:hover{background:#a5e6ff17}
+@media(max-height:660px){
+ .pocket{height:97vh}.pocket header{padding:.62rem 1rem}.pkBrand small{display:none}.pocket main{padding:.75rem 1rem .4rem;gap:1rem}.pocket nav button{padding:.49rem 0}.pocket footer{padding:.34rem 1rem .6rem}
+ .pkRow{min-height:3rem;padding:.36rem .58rem}.pkCaption{padding:3rem .85rem .62rem}.pkCaption h2{font-size:1.28rem}.pkCaption p{font-size:.86rem}
+}
+@media(max-width:860px){
+ .pkGoal{display:none}.pocket header{gap:.86rem}.pocket nav button{gap:.22rem}.pkActions button{font-size:.86rem}
+}
+@media(max-width:690px),(orientation:portrait){
+ .pocket{height:97vh}.pocket header{padding:.6rem 1rem;gap:.6rem}.pkBrand strong,.pkMoney{font-size:1.32rem}.pkBrand small,.pocket nav svg,.pkClose kbd,.pkCaption small{display:none}
+ .pocket main{grid-template-columns:1fr;grid-template-rows:42% 1fr;gap:.7rem;padding:.72rem}.pocket nav button{font-size:.87rem;letter-spacing:0;padding:.7rem 0}
+ .pkCaption{padding:4rem .7rem .5rem}.pkCaption h2{font-size:1.24rem}.pkCaption p{font-size:.8rem}.pocket footer{padding:.25rem .9rem .64rem;font-size:.78rem}
+ .pkRow{min-height:3.06rem;padding:.42rem}.roomPreview{height:100%}.pkColumn{gap:.45rem}.pkRow .pkLabel span{font-size:.72rem}.pkTotals{padding:.4rem}
+}
